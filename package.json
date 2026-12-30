@@ -30,6 +30,8 @@
     "braces": "file:vendor/guarded-braces"
   },
   "overrides": {
-    "braces": "$braces"
+    "braces": "$braces",
+    "css-select": "^7.0.0",
+    "htmlparser2": "^12.0.0"
   }
 }
