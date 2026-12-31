@@ -1,5 +1,4 @@
 const path = require('path');
-const HtmlWebpackPlugin = require('html-webpack-plugin'); // Importe o plugin
 const CopyPlugin = require('copy-webpack-plugin');
 
 module.exports = {
@@ -19,12 +18,8 @@ module.exports = {
     allowedHosts: 'all',
   },
   plugins: [
-    new HtmlWebpackPlugin({
-      template: './index.html', // Caminho para o seu index.html existente
-      filename: 'index.html', // Nome do arquivo de saída no diretório dist
-    }),
     new CopyPlugin({
-      patterns: [{ from: 'style.css', to: 'style.css' }],
+      patterns: [{ from: 'index.html', to: 'index.html' }, { from: 'style.css', to: 'style.css' }],
     }),
   ],
   // Adicione regras para carregar CSS se você estiver importando no JS
